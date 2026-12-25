@@ -5,7 +5,7 @@ move your pawn or place a wall. Walls slow your opponent but may never cut off a
 
 ![Game window](assets/gui_screenshot.png)
 
-**Demo video:** [Watch the demo](https://drive.google.com/file/d/1PObtlc273hMrE0CPMLhYXx1_t5YuC_5E/view?usp=sharing)
+**Demo video:** [Watch the demo](https://drive.google.com/file/d/1GpvW0Y5oA3uTYqPYPBT7dGlyfbANEjhP/view?usp=sharing)
 
 ## Features
 - Full two-player rules: jumps, diagonal jumps, wall overlap/crossing checks, BFS path rule.
